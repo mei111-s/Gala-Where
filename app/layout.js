@@ -4,7 +4,7 @@ import Link from "next/link";
 import { CATEGORIES } from "@/lib/data";
 import SearchBar from "@/components/SearchBar";
 
-const mono = JetBrains_Mono({
+const mono = JetBrains_Mono( {
   subsets: ["latin"],
   weight: ["400", "500"],
   variable: "--font-mono",
